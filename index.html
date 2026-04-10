@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Affiliate Masterclass - Dark Edition</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { 
+            font-family: 'Inter', sans-serif; 
+            scroll-behavior: smooth; 
+            background-color: #0f172a; 
+        }
+        .dark-card {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .gradient-text {
+            background: linear-gradient(to right, #60a5fa, #fbbf24);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero-glow {
+            position: absolute;
+            top: -10%;
+            right: -10%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(59, 130, 246, 0.2) 0%, transparent 70%);
+            z-index: -1;
+        }
+    </style>
+</head>
+<body class="text-gray-200">
+
+    <!-- Header / Navigation -->
+    <nav class="fixed w-full z-50 bg-slate-900/80 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="text-2xl font-bold text-blue-500">AFFILIATE<span class="text-white">PRO</span></span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#about" class="text-gray-300 hover:text-blue-400 font-medium transition">Giới thiệu</a>
+                    <a href="#curriculum" class="text-gray-300 hover:text-blue-400 font-medium transition">Lộ trình</a>
+                    <a href="#pricing" class="text-gray-300 hover:text-blue-400 font-medium transition">Học phí</a>
+                    <a href="#faq" class="text-gray-300 hover:text-blue-400 font-medium transition">FAQ</a>
+                </div>
+                <div>
+                    <a href="#register" class="bg-blue-600 text-white px-6 py-2 rounded-full font-semibold hover:bg-blue-500 transition shadow-lg shadow-blue-900/20">Đăng ký</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 md:pt-48 md:pb-40 overflow-hidden">
+        <div class="hero-glow"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-12 md:mb-0 z-10">
+                <span class="inline-block py-1 px-3 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-400 text-sm font-semibold mb-6">
+                    🔥 Khóa học hot nhất 2024
+                </span>
+                <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-6 text-white">
+                    Làm Chủ Thu Nhập <br>
+                    <span class="gradient-text">Affiliate Marketing</span>
+                </h1>
+                <p class="text-lg text-gray-400 mb-8 max-w-lg">
+                    Xây dựng cổ máy in tiền tự động từ con số 0. Lộ trình thực chiến giúp bạn đạt $1000/tháng nhanh nhất.
+                </p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#register" class="bg-yellow-500 text-slate-900 text-center px-8 py-4 rounded-xl font-bold text-lg hover:bg-yellow-400 transition shadow-xl shadow-yellow-900/20">
+                        Bắt đầu ngay
+                    </a>
+                    <a href="#curriculum" class="bg-slate-800 text-white text-center px-8 py-4 rounded-xl font-bold text-lg border border-white/10 hover:bg-slate-700 transition">
+                        Khám phá lộ trình
+                    </a>
+                </div>
+                <div class="mt-10 flex items-center space-x-4 text-sm text-gray-400">
+                    <div class="flex -space-x-2">
+                        <img class="w-10 h-10 rounded-full border-2 border-slate-900" src="https://i.pravatar.cc/100?u=1" alt="Student">
+                        <img class="w-10 h-10 rounded-full border-2 border-slate-900" src="https://i.pravatar.cc/100?u=2" alt="Student">
+                        <img class="w-10 h-10 rounded-full border-2 border-slate-900" src="https://i.pravatar.cc/100?u=3" alt="Student">
+                    </div>
+                    <span><strong class="text-white">2.5k+</strong> học viên đang theo học</span>
+                </div>
+            </div>
+            <div class="md:w-1/2 relative">
+                <div class="relative z-10 p-2 bg-gradient-to-br from-blue-500/20 to-purple-500/20 rounded-3xl border border-white/10 shadow-2xl">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800" alt="Data Dashboard" class="rounded-2xl opacity-90">
+                </div>
+                <!-- Abstract elements -->
+                <div class="absolute -top-10 -right-10 w-32 h-32 bg-blue-600/20 blur-3xl rounded-full"></div>
+                <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-purple-600/20 blur-3xl rounded-full"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="py-12 bg-slate-900/50 border-y border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <div class="text-3xl font-bold text-white mb-1">95%</div>
+                    <div class="text-gray-500 text-sm uppercase tracking-wider">Học viên hài lòng</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold text-white mb-1">12+</div>
+                    <div class="text-gray-500 text-sm uppercase tracking-wider">Dự án thực tế</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold text-white mb-1">$2.5M</div>
+                    <div class="text-gray-500 text-sm uppercase tracking-wider">Tổng hoa hồng tạo ra</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold text-white mb-1">24/7</div>
+                    <div class="text-gray-500 text-sm uppercase tracking-wider">Hỗ trợ kỹ thuật</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="about" class="py-24 bg-[#0f172a]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Tại sao chọn chúng tôi?</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">Kiến thức được đúc kết từ 5 năm làm nghề, không nói lý thuyết suông.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="dark-card p-8 rounded-2xl hover:bg-slate-800 transition group">
+                    <div class="w-14 h-14 bg-blue-500/10 rounded-xl flex items-center justify-center mb-6 group-hover:bg-blue-500/20 transition">
+                        <i class="fas fa-brain text-2xl text-blue-500"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-white">Tư duy hệ thống</h3>
+                    <p class="text-gray-400">Cách xây dựng mô hình kinh doanh bền vững, không chỉ là "ăn xổi" trong ngắn hạn.</p>
+                </div>
+                <div class="dark-card p-8 rounded-2xl hover:bg-slate-800 transition group">
+                    <div class="w-14 h-14 bg-purple-500/10 rounded-xl flex items-center justify-center mb-6 group-hover:bg-purple-500/20 transition">
+                        <i class="fas fa-magic text-2xl text-purple-500"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-white">Công cụ AI độc quyền</h3>
+                    <p class="text-gray-400">Ứng dụng AI để sáng tạo nội dung hàng loạt trên TikTok, Facebook, YouTube.</p>
+                </div>
+                <div class="dark-card p-8 rounded-2xl hover:bg-slate-800 transition group">
+                    <div class="w-14 h-14 bg-green-500/10 rounded-xl flex items-center justify-center mb-6 group-hover:bg-green-500/20 transition">
+                        <i class="fas fa-handshake text-2xl text-green-500"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-white">Mạng lưới Partner</h3>
+                    <p class="text-gray-400">Được kết nối trực tiếp với các sàn Affiliate lớn để nhận mức hoa hồng cao nhất (Private offer).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Curriculum -->
+    <section id="curriculum" class="py-24 bg-slate-900">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16">
+                <div class="mb-6 md:mb-0">
+                    <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Lộ trình 8 tuần thực chiến</h2>
+                    <p class="text-gray-400 text-lg">Từ con số không đến thu nhập nghìn đô.</p>
+                </div>
+                <div class="flex space-x-2">
+                    <span class="bg-blue-600/20 text-blue-400 text-xs font-bold px-3 py-1 rounded-full uppercase">Cập nhật 2024</span>
+                </div>
+            </div>
+            
+            <div class="space-y-6">
+                <!-- Step -->
+                <div class="dark-card p-6 rounded-2xl flex flex-col md:flex-row gap-6 items-center">
+                    <div class="text-5xl font-black text-slate-800 flex-shrink-0">01</div>
+                    <div class="flex-grow text-center md:text-left">
+                        <h4 class="text-xl font-bold text-white">Mindset & Niche Research</h4>
+                        <p class="text-gray-400">Cách chọn ngách thị trường ít cạnh tranh nhưng lợi nhuận cực cao.</p>
+                    </div>
+                    <div class="hidden md:block w-px h-12 bg-white/10"></div>
+                    <div class="text-blue-400 font-mono">Tuần 1-2</div>
+                </div>
+                <!-- Step -->
+                <div class="dark-card p-6 rounded-2xl flex flex-col md:flex-row gap-6 items-center">
+                    <div class="text-5xl font-black text-slate-800 flex-shrink-0">02</div>
+                    <div class="flex-grow text-center md:text-left">
+                        <h4 class="text-xl font-bold text-white">AI Content Automation</h4>
+                        <p class="text-gray-400">Dùng AI sản xuất hàng trăm video/bài viết mỗi ngày hoàn toàn tự động.</p>
+                    </div>
+                    <div class="hidden md:block w-px h-12 bg-white/10"></div>
+                    <div class="text-blue-400 font-mono">Tuần 3-4</div>
+                </div>
+                <!-- Step -->
+                <div class="dark-card p-6 rounded-2xl flex flex-col md:flex-row gap-6 items-center border-blue-500/30 border">
+                    <div class="text-5xl font-black text-blue-900/50 flex-shrink-0">03</div>
+                    <div class="flex-grow text-center md:text-left">
+                        <h4 class="text-xl font-bold text-white">Paid Traffic Secrets</h4>
+                        <p class="text-gray-400">Bí mật chạy quảng cáo Facebook, TikTok không sợ lỗ vốn.</p>
+                    </div>
+                    <div class="hidden md:block w-px h-12 bg-white/10"></div>
+                    <div class="text-blue-400 font-mono">Tuần 5-6</div>
+                </div>
+                <!-- Step -->
+                <div class="dark-card p-6 rounded-2xl flex flex-col md:flex-row gap-6 items-center">
+                    <div class="text-5xl font-black text-slate-800 flex-shrink-0">04</div>
+                    <div class="flex-grow text-center md:text-left">
+                        <h4 class="text-xl font-bold text-white">Optimization & Scaling</h4>
+                        <p class="text-gray-400">Tối ưu hóa lợi nhuận và nhân bản hệ thống lên quy mô lớn.</p>
+                    </div>
+                    <div class="hidden md:block w-px h-12 bg-white/10"></div>
+                    <div class="text-blue-400 font-mono">Tuần 7-8</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="py-24 bg-[#0f172a]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-20">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Mức giá ưu đãi hôm nay</h2>
+                <p class="text-gray-400">Cam kết hoàn tiền 100% nếu không thấy hiệu quả sau 30 ngày.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <!-- Basic -->
+                <div class="dark-card p-10 rounded-3xl border border-white/5 flex flex-col hover:border-blue-500/50 transition">
+                    <h3 class="text-2xl font-bold text-white mb-2 text-center">Basic Edition</h3>
+                    <p class="text-gray-500 text-center mb-8">Dành cho người mới tập tành</p>
+                    <div class="text-center mb-8">
+                        <span class="text-gray-500 line-through block text-lg">4.500.000đ</span>
+                        <span class="text-5xl font-black text-white">1.990.000đ</span>
+                    </div>
+                    <ul class="space-y-4 mb-10 flex-grow">
+                        <li class="flex items-center text-gray-400"><i class="fas fa-check-circle text-blue-500 mr-3"></i> 50+ Video bài giảng</li>
+                        <li class="flex items-center text-gray-400"><i class="fas fa-check-circle text-blue-500 mr-3"></i> Ebook hướng dẫn thực hành</li>
+                        <li class="flex items-center text-gray-400"><i class="fas fa-check-circle text-blue-500 mr-3"></i> Support qua Ticket 24/7</li>
+                    </ul>
+                    <a href="#register" class="block w-full text-center py-4 rounded-xl border border-blue-500 text-blue-400 font-bold hover:bg-blue-500/10 transition">Đăng ký ngay</a>
+                </div>
+
+                <!-- Pro -->
+                <div class="bg-blue-600 p-10 rounded-3xl flex flex-col relative shadow-2xl shadow-blue-900/50">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-yellow-400 text-blue-900 text-xs font-black px-4 py-1 rounded-full uppercase tracking-widest">Khuyên dùng</div>
+                    <h3 class="text-2xl font-bold text-white mb-2 text-center">Elite Mentoring</h3>
+                    <p class="text-blue-100 text-center mb-8 opacity-80">Dành cho người muốn bứt phá</p>
+                    <div class="text-center mb-8 text-white">
+                        <span class="line-through block text-lg opacity-60">12.000.000đ</span>
+                        <span class="text-5xl font-black">4.990.000đ</span>
+                    </div>
+                    <ul class="space-y-4 mb-10 flex-grow">
+                        <li class="flex items-center text-white"><i class="fas fa-check-circle text-yellow-400 mr-3"></i> Tất cả từ gói Basic</li>
+                        <li class="flex items-center text-white"><i class="fas fa-check-circle text-yellow-400 mr-3"></i> 4 buổi Coaching trực tiếp</li>
+                        <li class="flex items-center text-white"><i class="fas fa-check-circle text-yellow-400 mr-3"></i> Tặng kho Landing Page (Pre-built)</li>
+                        <li class="flex items-center text-white"><i class="fas fa-check-circle text-yellow-400 mr-3"></i> Tham gia cộng đồng Mastermind</li>
+                    </ul>
+                    <a href="#register" class="block w-full text-center py-4 rounded-xl bg-white text-blue-600 font-bold hover:bg-gray-100 transition shadow-lg">Lấy ưu đãi Elite</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration -->
+    <section id="register" class="py-24 bg-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="dark-card rounded-3xl p-8 md:p-16 flex flex-col md:flex-row gap-12 items-center overflow-hidden relative">
+                <div class="absolute top-0 right-0 w-64 h-64 bg-blue-600/10 blur-[100px] -z-10"></div>
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl md:text-5xl font-bold text-white mb-6">Bạn đã sẵn sàng thay đổi cuộc đời?</h2>
+                    <p class="text-gray-400 text-lg mb-8 leading-relaxed">Đừng để sự trì hoãn làm mất đi cơ hội của bạn. Hãy là một trong 10 người cuối cùng nhận ưu đãi 60%.</p>
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-white/5 rounded-full flex items-center justify-center">
+                                <i class="fas fa-shield-alt text-blue-500"></i>
+                            </div>
+                            <span class="text-gray-300">Thanh toán bảo mật qua chuyển khoản/ví điện tử.</span>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-white/5 rounded-full flex items-center justify-center">
+                                <i class="fas fa-bolt text-yellow-500"></i>
+                            </div>
+                            <span class="text-gray-300">Kích hoạt tài khoản học ngay lập tức.</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2 w-full">
+                    <form id="enrollForm" class="bg-slate-800 p-8 rounded-2xl border border-white/5 shadow-inner">
+                        <div class="grid grid-cols-1 gap-4">
+                            <div>
+                                <label class="text-sm font-medium text-gray-400 mb-1 block">Tên của bạn</label>
+                                <input type="text" class="w-full bg-slate-900 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-blue-500 text-white transition">
+                            </div>
+                            <div>
+                                <label class="text-sm font-medium text-gray-400 mb-1 block">Zalo / Số điện thoại</label>
+                                <input type="tel" class="w-full bg-slate-900 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-blue-500 text-white transition">
+                            </div>
+                            <div>
+                                <label class="text-sm font-medium text-gray-400 mb-1 block">Gói học</label>
+                                <select class="w-full bg-slate-900 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-blue-500 text-white transition">
+                                    <option>Gói Elite Mentoring (Khuyên dùng)</option>
+                                    <option>Gói Basic Edition</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="w-full bg-gradient-to-r from-blue-600 to-blue-500 text-white py-4 rounded-xl font-bold text-lg hover:from-blue-500 hover:to-blue-400 transition mt-4 shadow-lg shadow-blue-900/40">
+                                ĐĂNG KÝ NGAY TẠI ĐÂY
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 bg-[#080d1a] border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-8 md:mb-0">
+                    <span class="text-2xl font-bold text-blue-500">AFFILIATE<span class="text-white">PRO</span></span>
+                    <p class="text-gray-500 mt-2 text-sm">Học viện đào tạo Marketing thực chiến hàng đầu.</p>
+                </div>
+                <div class="flex space-x-6">
+                    <a href="#" class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center hover:bg-blue-500/20 transition text-gray-400 hover:text-blue-500">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center hover:bg-red-500/20 transition text-gray-400 hover:text-red-500">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center hover:bg-white/20 transition text-gray-400 hover:text-white">
+                        <i class="fab fa-tiktok"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="mt-12 pt-8 border-t border-white/5 text-center text-gray-600 text-sm">
+                &copy; 2024 Affiliate Pro. Phát triển bởi Đội ngũ Chuyên gia.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Form submission simulation
+        document.getElementById('enrollForm').onsubmit = function(e) {
+            e.preventDefault();
+            const btn = this.querySelector('button');
+            const originalText = btn.textContent;
+            
+            btn.textContent = 'Đang xử lý...';
+            btn.disabled = true;
+
+            setTimeout(() => {
+                const message = document.createElement('div');
+                message.className = 'fixed bottom-10 right-10 bg-blue-600 text-white px-8 py-4 rounded-2xl shadow-2xl z-[100] border border-white/20 animate-bounce';
+                message.innerHTML = '<strong>Thành công!</strong><br>Bạn sẽ nhận được cuộc gọi tư vấn sau 5 phút.';
+                document.body.appendChild(message);
+                
+                btn.textContent = originalText;
+                btn.disabled = false;
+                this.reset();
+                
+                setTimeout(() => message.remove(), 5000);
+            }, 1500);
+        };
+    </script>
+</body>
+</html>
